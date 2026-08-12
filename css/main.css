@@ -1,0 +1,354 @@
+/*섹션1 영역*/
+.m_sec01 {
+    height: 100vh;
+    overflow: hidden;
+}
+/* --슬라이드 영역*/
+.visual {
+    height: 600px;
+    position: relative;
+    width: 100%;
+}
+.wrapper2 {
+    display: none;
+}
+.swiper.mySwiper.gallery_top.swiper-container-initialized.swiper-container-horizontal {
+    overflow-x: hidden;
+}
+.swiper-slide {
+    width: 100%;
+    height: 450px;
+}
+.slide1 {
+    background: url(../images/visual.jpg) no-repeat 62% / cover;
+}
+.slide2 {
+    background: url(../images/visual02.jpg) no-repeat 100% / cover;
+}
+.slide3 {
+    background: url(../images/visual05.jpg) no-repeat 55% / cover;
+}
+/*페이지네이션*/
+.swiper-container-horizontal > .swiper-pagination-progressbar {
+    position: absolute;
+    top: 599px;
+}
+.swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+    background: #333;
+}
+.swiper-pagination-fraction {
+    bottom: 119px;
+    left: -65px;
+    font-weight: 900;
+}
+
+/* --슬라이드 btn*/
+.swiper-button-prev {
+    left: 20px;
+}
+.swiper-button-next {
+    right: 60%;
+}
+.swiper-button-prev, 
+.swiper-button-next {
+    top: 650px;
+    height: 2px;
+    width: 40px;
+    background: #333;
+    position: absolute;
+}
+.swiper-button-prev:hover:after, 
+.swiper-button-next:hover:after {
+    width: 15px;
+    height: 15px;
+}
+/* --슬라이드 btn after*/
+.swiper-button-prev:after,
+.swiper-button-next:after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    border: 2px solid #333;
+    background: transparent;
+    transition: .3s;
+}
+.swiper-button-prev:after {
+    left: -9px;
+}
+.swiper-button-next:after {
+    right: -9px;
+}
+/* --슬라이드 btn before*/
+.swiper-button-prev:before {
+    content: 'prev';
+    right: -35px;
+}
+.swiper-button-next:before {
+    content: 'next';
+    left: -35px;
+}
+.swiper-button-prev:before, 
+.swiper-button-next:before {
+    color: #333;
+    position: absolute;
+    top: -11px;
+    font-weight: 500;
+}
+
+.empty {
+    padding: 0 150px;
+}
+/* --타이밍 영역*/
+.time {
+    width: 130px;
+    height: 3px;
+    background: #ddd;
+    position: absolute;
+    top: 470px;
+    left: 35px;
+}
+.time > span {
+    width: 0;
+    height: 100%;
+    background: #333;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.time > span.active {
+    width: 100%;
+    transition: width 5s;
+    transition-timing-function: linear;
+}
+
+/* --사이드 메뉴 */
+.side_menu {
+    width: 50px;
+    height: 200px;
+    position: fixed;
+    right: 5px;
+    top: 60%;
+    background: #333;
+    border-radius: 20px;
+    padding: 10px 0;
+    z-index: 50;
+}
+.side_menu a {
+    display: block;
+    width: 50px;
+    text-align: center;
+    padding: 13px 0;
+}
+.side_menu a .fab {
+    color: #fff;
+    font-size: 24px;
+}
+.side_menu .top {
+    width: 50px;
+    height: 50px;
+    position: relative;
+    cursor: pointer;
+}
+.side_menu .top:before, 
+.side_menu .top:after {
+    content: '';
+    position: absolute;
+    bottom: 27px;
+    width: 20px;
+    height: 2px;
+    background: #fff;
+}
+.side_menu .top:after {
+    transform: rotate(45deg);
+    left: 22px;
+}
+.side_menu .top:before {
+    left: 9px;
+    transform: rotate(-45deg);
+}
+
+/* --비쥬얼 타이틀 */
+.title {
+    width: 500px;
+    overflow: hidden;
+}
+.title > h2 {
+    font-size: 50px;
+    width: 50px;
+    height: 100%;
+    position: absolute;
+    right: 2px;
+    top: 62px;
+    color: #eee;
+    /*-webkit-text-stroke: 1px #eee;
+    text-stroke: 1px #eee;*/
+    font-weight: 900;
+    text-align: left;
+    z-index: -1;
+    writing-mode: vertical-rl;
+}
+/*.m_sec01 .title > span {
+    font-family: 'Petemoss', cursive;
+    font-size: 200px;
+    color: #eee;
+    position: absolute;
+    right: -8px;
+    top: 760px;
+    z-index: -1;
+}*/
+
+/*이벤트 영역*/
+.event {
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+    bottom: 110px;
+}
+.event > h2 {
+    font-weight: 900;
+    color: #333;
+    font-size: 50px;
+}
+.event > h3 {
+    line-height: 1.6;
+}
+.event > button {
+    margin-top: 10px;
+    
+    background: #fff;
+    border: 1px solid #333;
+    box-sizing: border-box;
+}
+.event > button ~ button {
+    margin-left: 15px;
+}
+.event > button > a {
+    display: block;
+    padding: 10px 15px;
+    position: relative;
+    overflow: hidden;
+    color: #333;
+    z-index: 100;
+    font-size: 14px;
+}
+
+
+/*스크롤 다운 영역*/
+.scroll_down {
+    position: absolute;
+    right: 0;
+    bottom: 5%;
+    transform: translateX(-50%);
+}
+.scroll_down p {
+    font-weight: 500;
+    text-align: center;
+}
+.scroll_down div:nth-child(2) {
+    margin-top: 10px;
+    width: 50px;
+    height: 40px;
+    overflow-y: hidden;
+    position: relative;
+}
+.scroll_down div:nth-child(2):before {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 30px;
+    background: #333;
+    left: 50%;
+    top: -30px;
+    transform: translateX(-50%);
+    animation: scroll 1.5s infinite;
+}
+@keyframes scroll {
+    0% {
+        top: -30px;
+    }
+    100% {
+        top: 50px;
+    }
+}
+
+/*섹션2, 섹션4 영역*/
+.m_sec02, .m_sec04 {
+    background: #333;
+    overflow: hidden;
+    padding: 10px 0;
+}
+.rolling_banner, .rolling_banner2 {
+    width: 1200px;
+}
+.banner_wrap, .banner_wrap2 {
+    width: 1000px;
+    overflow: hidden;
+}
+.container, .container2 {
+    display: flex;
+}
+.banner, .banner2 {
+    display: flex;
+}
+.banner p, .banner2 p {
+    width: 200px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*섹션3 영역*/
+.m_sec03 ul {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.m_sec03 ul li {
+    width: 50%;
+    height: 300px;
+    border-top: 1px solid #333;
+    box-sizing: border-box;
+}
+.m_sec03 ul li ~ li {
+    border-left: 1px solid #333;
+}
+.m_sec03 ul li div {
+    width: 100%;
+    height: 100%;
+    filter: grayscale(50);
+}
+.m_sec03 ul li:nth-child(1) div {
+    background: url(../images/img01.jpg) no-repeat 47% 24%;
+}
+.m_sec03 ul li:nth-child(2) div {
+    background: url(../images/img02.jpg) no-repeat 19% 61%;
+}
+.m_sec03 ul li:nth-child(3) div {
+    background: url(../images/img03.jpg) no-repeat 37% / cover;
+}
+.m_sec03 ul li:nth-child(4) div {
+    background: url(../images/img04.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(5) div {
+    background: url(../images/img05.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(6) div {
+    background: url(../images/img06.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(7) div {
+    background: url(../images/img07.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(8) div {
+    background: url(../images/img08.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(9) div {
+    background: url(../images/img09.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li:nth-child(10) div {
+    background: url(../images/img10.jpg) no-repeat 100% / cover;
+}
+.m_sec03 ul li div:hover {
+    filter: grayscale(0);
+}
